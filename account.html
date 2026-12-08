@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Membership | Titan Fitness Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar container">
+            <a class="logo" href="index.html">Titan Fitness Club</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="trainers.html">Trainers</a>
+                <a href="membership.html">Membership</a>
+                <a href="facilities.html">Facilities</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+    <main class="member-account">
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow">Member account</p>
+                <h1>My Membership</h1>
+                <p id="member-welcome">Your Titan Fitness Club account details.</p>
+            </div>
+        </section>
+        <section class="section container">
+            <div class="card-grid three-columns">
+                <article class="card member-details">
+                    <span class="card-number">01</span>
+                    <h2>Member Details</h2>
+                    <p><strong>Name:</strong> <span id="member-name"></span></p>
+                    <p><strong>Email:</strong> <span id="member-email"></span></p>
+                    <p><strong>Phone:</strong> <span id="member-phone"></span></p>
+                </article>
+                <article class="card member-details">
+                    <span class="card-number">02</span>
+                    <h2>Active Membership</h2>
+                    <p><strong>Plan:</strong> <span id="member-plan"></span></p>
+                    <p><strong>Monthly fee:</strong> <span id="member-price"></span></p>
+                    <p><strong>Status:</strong> <span id="member-status"></span></p>
+                    <p><strong>Active since:</strong> <span id="member-start-date"></span></p>
+                </article>
+                <article class="card member-details">
+                    <span class="card-number">03</span>
+                    <h2>Plan Benefits</h2>
+                    <p id="member-benefits"></p>
+                </article>
+            </div>
+            <p class="member-actions">
+                <a class="button" href="membership.html">View Membership Plans</a>
+            </p>
+        </section>
+    </main>
+    <footer class="footer"></footer>
+    <script src="script.js"></script>
+</body>
+</html>

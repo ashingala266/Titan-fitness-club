@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Membership | Titan Fitness Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar container">
+            <a class="logo" href="index.html">Titan Fitness Club</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="trainers.html">Trainers</a>
+                <a href="membership.html">Membership</a>
+                <a href="facilities.html">Facilities</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+    <main class="form-page">
+        <section class="form-card join-card">
+            <p class="eyebrow">Complete your membership</p>
+            <h1>Join Titan Fitness Club</h1>
+            <form id="membership-join-form">
+                <label for="join-name">Full Name</label>
+                <input id="join-name" type="text" autocomplete="name" required>
+                <label for="join-email">Email</label>
+                <input id="join-email" type="email" autocomplete="email" required>
+                <label for="join-phone">Mobile Number</label>
+                <input id="join-phone" type="tel" autocomplete="tel" required>
+                <label for="join-age">Age</label>
+                <input id="join-age" type="number" min="1" max="120" required>
+                <label for="join-gender">Gender</label>
+                <select id="join-gender" required>
+                    <option value="">Select gender</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                </select>
+                <label for="join-plan">Selected Membership Plan</label>
+                <select id="join-plan" required>
+                    <option value="Basic">Basic</option>
+                    <option value="Standard">Standard</option>
+                    <option value="Premium">Premium</option>
+                </select>
+                <div class="card join-plan-details">
+                    <h2 id="join-plan-name"></h2>
+                    <p class="price"><strong id="join-monthly-price"></strong><span>/month</span></p>
+                    <ul id="join-plan-benefits"></ul>
+                    <p><strong>Total amount:</strong> <span id="join-total-amount"></span></p>
+                </div>
+                <label for="join-duration">Membership Duration</label>
+                <select id="join-duration" required>
+                    <option value="1">1 Month</option>
+                    <option value="3">3 Months</option>
+                    <option value="6">6 Months</option>
+                    <option value="12">12 Months</option>
+                </select>
+                <label for="join-start-date">Membership Start Date</label>
+                <input id="join-start-date" type="date" required>
+                <label for="join-goal">Fitness Goal</label>
+                <select id="join-goal" required>
+                    <option value="">Select fitness goal</option>
+                    <option value="Weight Loss">Weight Loss</option>
+                    <option value="Muscle Gain">Muscle Gain</option>
+                    <option value="Fitness">Fitness</option>
+                    <option value="Bodybuilding">Bodybuilding</option>
+                </select>
+                <label for="join-address">Address</label>
+                <textarea id="join-address" rows="3" required></textarea>
+                <label for="join-emergency-phone">Emergency Contact Number</label>
+                <input id="join-emergency-phone" type="tel" required>
+                <label for="join-health">Health Information (Optional)</label>
+                <textarea id="join-health" rows="3"></textarea>
+                <button class="button full-width" type="submit">Submit Membership</button>
+            </form>
+        </section>
+    </main>
+    <footer class="footer"></footer>
+    <script src="script.js"></script>
+</body>
+</html>
